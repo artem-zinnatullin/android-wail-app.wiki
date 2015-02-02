@@ -6,4 +6,6 @@
 
 * [Git work flow on the project](https://github.com/artem-zinnatullin/android-wail-app/wiki/Git-work-flow-on-the-project)
 
+* [Testing](https://github.com/artem-zinnatullin/android-wail-app/wiki/Testing)
+
 * Project sources style guides (Java and resources)
