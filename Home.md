@@ -1,6 +1,6 @@
-###Welcome to the Android WAIL App wiki!
+### Welcome to the Android WAIL App wiki!
 
-##Here are 4 main documents:
+## Here are 4 main documents:
 
 * [Git commits style guides](https://github.com/artem-zinnatullin/android-wail-app/wiki/Git-commits-guides)
 
